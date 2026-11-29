@@ -10,6 +10,11 @@ The name IKAI is recorded here using the founder-provided Turkana naming context
 
 ## Start here
 
+## Consciousness, perception and embodied experience — 2026-11-29
+
+IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/feloh-corpus/pull/117) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
+
+
 - [Knowledge base](wiki/) — concepts, architecture, engineering, governance and source routing.
 - [Reflective-computing overview](wiki/architecture/overview.md).
 - [Research protocol](docs/RESEARCH-PROTOCOL.md) · [Research agenda](docs/research-agenda.md).
