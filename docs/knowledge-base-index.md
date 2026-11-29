@@ -61,6 +61,16 @@ For every experiment, record the question, status/date, source commit, hardware/
 
 ## Non-negotiable boundaries
 
+## Consciousness, perception and embodied experience — 2026-11-29
+
+IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/feloh-corpus/pull/117) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
+
+- Investigate perception, attention, memory, interoception and embodied cognition through appropriate scholarship and participant-governed methods.
+- Do not treat ether, universal consciousness, spiritual frequencies, loosh or reincarnation claims as established physical mechanisms or software requirements.
+- Keep empirical findings, participant testimony, cultural knowledge, philosophical interpretation and theological belief distinct.
+- IKAI does not diagnose, infer hidden mental states, rank people or claim to measure consciousness.
+
+
 - No face identification, biometric identity matching, covert surveillance, diagnosis, person scoring or hidden profiling.
 - Do not infer health, emotion, personality, identity or capability from movement or sensor data.
 - External processing requires an explicit purpose and reviewed data-flow, retention and access model.
