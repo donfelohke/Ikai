@@ -63,7 +63,7 @@ For every experiment, record the question, status/date, source commit, hardware/
 
 ## Consciousness, perception and embodied experience — 2026-11-29
 
-IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/feloh-corpus/pull/117) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
+IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
 
 - Investigate perception, attention, memory, interoception and embodied cognition through appropriate scholarship and participant-governed methods.
 - Do not treat ether, universal consciousness, spiritual frequencies, loosh or reincarnation claims as established physical mechanisms or software requirements.
