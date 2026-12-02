@@ -28,6 +28,10 @@
 - [Reflective Computing Research Alignment](REFLECTIVE-COMPUTING-RESEARCH-ALIGNMENT-2026-11.md)
 - [NVIDIA XR AI Architecture Comparative Study (2026-11-18)](NVIDIA-XR-AI-ARCHITECTURE-COMPARATIVE-STUDY-2026-11-18.md)
 
+### African history, knowledge and reflective futures
+- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared historical source framework.
+- [Black Hinterland — Existence, Knowledge Governance and Reflective Futures](BLACK-HINTERLAND-EXISTENCE-KNOWLEDGE-AND-REFLECTIVE-FUTURES-2026-11-22.md) — IKAI-specific research boundary and participant-authority implications.
+
 ### Identity, foundations and context
 - [IKAI Name Note](IKAI-NAME-NOTE.md)
 - [Foundations](FOUNDATIONS.md)
