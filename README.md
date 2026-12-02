@@ -17,6 +17,8 @@ IKAI's bounded contribution concerns researchable questions about perception, at
 
 - [Knowledge base](wiki/) — concepts, architecture, engineering, governance and source routing.
 - [African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared historical evidence on medicine, technology, intellectual traditions, trade, ecology and representation.
+- [Oruka — Sage Philosophy primary texts and critical debates](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — a bounded reference for individual philosophical authorship and dialogic knowledge.
+- [Turkana intellectual history and living knowledge](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — situated oral, ecological and social knowledge; IKAI's contribution remains knowledge governance and participant authority.
 - [Reflective-computing overview](wiki/architecture/overview.md).
 - [Research protocol](docs/RESEARCH-PROTOCOL.md) · [Research agenda](docs/research-agenda.md).
 - [Research evidence and release criteria](docs/research-evidence-and-release-criteria.md).
