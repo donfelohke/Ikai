@@ -1,10 +1,12 @@
-# IKAI — MIRROR / Reflective Computing
+# IKAI — Integration / Reflective Computing
 
 **Guiding principle:** a mirror, not a judge.  
 **Status:** RESEARCH / WORK IN PROGRESS — not a released product.  
 **Human author:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)
 
-IKAI investigates reflective computing: how reflective optics, displays, sensing, local computation and human-directed interaction can work together in physical environments. The mirror is an initial research embodiment, not the limit or definition of the project.
+**Founder-directed proposition: IKAI = NAKEBUSEN + WARENA.** NAKEBUSEN contributes the Beauty and embodied-care context; WARENA contributes systems engineering, computing and infrastructure. IKAI investigates their intersection through reflective computing.
+
+IKAI investigates how reflective optics, displays, optional sensing, local computation and human-directed interaction can work together in physical environments. The mirror is an initial research embodiment, not the limit or definition of the project. This is an integration of domains and capabilities—not a merger, released product, separate business or customer transaction interface.
 
 The name IKAI is recorded here using the founder-provided Turkana naming context: a female name meaning “home”. This is an attributed naming note, not a claim that the repository has completed independent linguistic or community validation.
 
@@ -78,3 +80,10 @@ The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corp
 ## Beauty × Movement ecosystem architecture · 2 December 2026
 
 - [Canonical Beauty × Movement — Ecosystem Architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — shared domain matrix, practice responsibilities, research and business boundaries, content/events, governance and R&D roadmap.
+
+
+## Relationship to WARENA MOVEMENT and GENJE
+
+IKAI's remit is reflective computing and human experience. It does not own the full movement-technology programme. WARENA MOVEMENT investigates movement science, sensing, motion systems and performance infrastructure; GENJE ZA WARENA retains cultural, artistic, choreographic and expressive practice.
+
+See the [canonical Beauty × Movement architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md).
