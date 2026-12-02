@@ -17,6 +17,12 @@ IKAI is reflective-computing research and work in progress. This index routes re
 - [Real-time bidirectional I/O and mirror systems](IKAI-REALTIME-BIDIRECTIONAL-IO-AND-MIRROR-SYSTEMS-2026-11-22.md) — updated with current V4L2, DMA-BUF, DRM/KMS, PipeWire and OpenXR interface contracts.
 - [WARENA — Real-time bidirectional I/O standards update](https://github.com/donfelohke/WARENA/blob/main/docs/research/REALTIME-BIDIRECTIONAL-IO-REFERENCE-UPDATE-2026-11-27.md) — shared Linux media-system integration and validation reference.
 
+## African history, knowledge and reflective futures
+- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared evidence-led history of intellectual traditions, medicine, technology, cities, trade, ecology and cartography.
+- [Black Hinterland — Existence, Knowledge Governance and Reflective Futures](BLACK-HINTERLAND-EXISTENCE-KNOWLEDGE-AND-REFLECTIVE-FUTURES-2026-11-22.md) — IKAI's bounded analysis of situated knowledge, participant authority and reflection.
+
+The FELOH Corpus owns the shared historical framework; IKAI owns only its reflective-computing and knowledge-governance interpretation. No historical tradition is treated as a precursor to digital computing.
+
 ## Governance and privacy
 - [Privacy model](privacy-model.md).
 - [Foundations](FOUNDATIONS.md).
