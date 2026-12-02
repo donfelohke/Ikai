@@ -2,7 +2,7 @@
 
 **Guiding principle:** a mirror, not a judge.  
 **Status:** RESEARCH / WORK IN PROGRESS — not a released product.  
-**Human author:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)
+**Founder & author:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)
 
 **Founder-directed proposition: IKAI = NAKEBUSEN + WARENA.** NAKEBUSEN contributes the Beauty and embodied-care context; WARENA contributes systems engineering, computing and infrastructure. IKAI investigates their intersection through reflective computing.
 
@@ -87,3 +87,7 @@ The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corp
 IKAI's remit is reflective computing and human experience. It does not own the full movement-technology programme. WARENA MOVEMENT investigates movement science, sensing, motion systems and performance infrastructure; GENJE ZA WARENA retains cultural, artistic, choreographic and expressive practice.
 
 See the [canonical Beauty × Movement architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md).
+
+## Portfolio-wide quality and navigation
+
+Use the [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) for shared requirements covering navigation, design, copy, accessibility, working interactions, links, engagement, security and evidence-based release claims. This standard complements this repository's specialist README and documentation; it does not override the owning project's technical or commercial authority.
