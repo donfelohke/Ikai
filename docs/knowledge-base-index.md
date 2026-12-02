@@ -30,6 +30,9 @@
 
 ### African history, knowledge and reflective futures
 - [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared historical source framework.
+- [Oruka — primary texts and critical debates](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — philosophical authorship, dialogic method, gender and translation critique.
+- [Turkana intellectual history and living knowledge](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — situated knowledge, oral memory and community-governed documentation.
+- [African deep-time population evidence update](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) — population evidence with explicit limits on genetic inference.
 - [Black Hinterland — Existence, Knowledge Governance and Reflective Futures](BLACK-HINTERLAND-EXISTENCE-KNOWLEDGE-AND-REFLECTIVE-FUTURES-2026-11-22.md) — IKAI-specific research boundary and participant-authority implications.
 
 ### Identity, foundations and context
