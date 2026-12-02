@@ -16,6 +16,7 @@ IKAI's bounded contribution concerns researchable questions about perception, at
 
 
 - [Knowledge base](wiki/) — concepts, architecture, engineering, governance and source routing.
+- [African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared historical evidence on medicine, technology, intellectual traditions, trade, ecology and representation.
 - [Reflective-computing overview](wiki/architecture/overview.md).
 - [Research protocol](docs/RESEARCH-PROTOCOL.md) · [Research agenda](docs/research-agenda.md).
 - [Research evidence and release criteria](docs/research-evidence-and-release-criteria.md).

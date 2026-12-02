@@ -8,7 +8,7 @@ How have particular African intellectual traditions described existence, personh
 
 The parent research programme is the FELOH Sovereign Corpus *Before Africa* dossier.
 
-**Master dossier (canon):** https://github.com/donfelohke/feloh-corpus/blob/main/docs/before-africa-research-dossier-2026-11-07.md  
+**Master dossier (canon):** https://github.com/donfelohke/feloh-corpus/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md  
 **Continental atlas & populations brief:** https://github.com/donfelohke/feloh-corpus/blob/main/docs/research-briefs/continental-atlas-and-populations-2026-11.md
 
 ## Comparative discipline
@@ -91,6 +91,12 @@ This is a contemporary design correspondence only. Oruka's project was a philoso
 **Maturity:** RESEARCH. No IKAI feature, participant evaluation or interview archive is claimed.
 
 
+
+## African Civilizations research expansion — 2 December 2026
+
+The FELOH Corpus has expanded the shared programme with an evidence-led [African Civilizations — Knowledge, Science, Technology and Historical Representation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) dossier. It covers the Amenemope–Proverbs comparison, Felkin's Buganda caesarean account, Mungo Park's West African observations, metallurgy, built heritage, manuscript cultures, ecological knowledge and cartographic representation.
+
+IKAI's contribution remains bounded to personhood, reflection, participant authority and knowledge governance. Historical analogies are contemporary interpretations, not claims that past traditions anticipated digital systems.
 
 ## BLACK HINTERLAND alignment — 22 November 2026
 
