@@ -2,7 +2,7 @@
 
 **Guiding principle:** a mirror, not a judge.  
 **Status:** RESEARCH / WORK IN PROGRESS — not a released product.  
-**Human author:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)
+**Founder & author:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)
 
 **Founder-directed proposition: IKAI = NAKEBUSEN + WARENA.** NAKEBUSEN contributes the Beauty and embodied-care context; WARENA contributes systems engineering, computing and infrastructure. IKAI investigates their intersection through reflective computing.
 
