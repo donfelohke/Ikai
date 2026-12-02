@@ -55,3 +55,7 @@ IKAI is a Turkana female name meaning “home”; this is the founder-provided n
 ## Portfolio-wide quality standard
 
 - [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
+
+## Quality and assurance
+
+- [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
