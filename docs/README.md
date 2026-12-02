@@ -3,6 +3,7 @@
 IKAI is reflective-computing research and work in progress. This index routes readers to its knowledge base, engineering studies, research methods and privacy boundaries.
 
 ## Start here
+- [Meaning, experience and reflective computing crosswalk (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-CROSSWALK-2026-12-02.md) — phenomenology, cognition, semiotics, participant authority and evidence boundaries.
 - [Knowledge base index](knowledge-base-index.md).
 - [Reflective computing master dossier](IKAI-REFLECTIVE-COMPUTING-MASTER-DOSSIER-2026-11-21.md).
 - [Research protocol](RESEARCH-PROTOCOL.md).
