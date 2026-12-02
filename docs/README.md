@@ -51,3 +51,7 @@ IKAI is a Turkana female name meaning “home”; this is the founder-provided n
 ## Cooperative, federated and embodied systems — 2026-11-27
 
 - [Cross-domain synthesis in FELOH Corpus](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — IKAI's boundary within local-first cooperative infrastructure, spatial interaction, reflective interfaces and participant authority. IKAI's mirror, optical and privacy records remain the specialist sources of record.
+
+## Portfolio-wide quality standard
+
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
