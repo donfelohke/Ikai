@@ -10,6 +10,9 @@ IKAI is reflective-computing research and work in progress. This index routes re
 - [Research agenda](research-agenda.md).
 - [Research evidence and release criteria](research-evidence-and-release-criteria.md).
 
+## Reflective surfaces, water mirrors and portal metaphors · 12 December 2026
+- [Reflective Surfaces, Water Mirrors and Portal Metaphors](IKAI-REFLECTIVE-SURFACES-WATER-MIRRORS-AND-PORTAL-METAPHORS-2026-12-12.md) — comparative optics, mirror/display technologies, water reflections, situated cultural knowledge, speculative claims and safe research experiments. RESEARCH / NO PROTOTYPE CLAIM.
+
 ## Mirror and optical engineering
 - [Mirror technology and scholarly research](IKAI-MIRROR-TECHNOLOGY-AND-SCHOLARLY-RESEARCH-2026-11-18.md).
 - [M1 engineering validation](IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md).
