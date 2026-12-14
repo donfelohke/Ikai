@@ -1,8 +1,8 @@
+# IKAI Documentation Index
+
 ## Reflective Spatial Interface architecture · 14 December 2026
 
 - [IKAI Reflective Spatial Interface (RSI) Architecture](IKAI-REFLECTIVE-SPATIAL-INTERFACE-ARCHITECTURE-2026-12-14.md) — proposed device-independent model for physical, mirror, reflected, sensor, virtual and optical coordinate frames; service contracts, privacy, data ownership and validation gates. RESEARCH / CONCEPT; no prototype or participant sensing claimed.
-
-# IKAI Documentation Index
 
 IKAI is reflective-computing research and work in progress. This index routes readers to its knowledge base, engineering studies, research methods and privacy boundaries.
 
