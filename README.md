@@ -10,6 +10,10 @@ NAKEBUSEN contributes the beauty and embodied-care context; WARENA contributes s
 
 The name is recorded using the founder-provided Turkana naming context: a female name meaning “home”. This attribution is not a claim of independent linguistic or community validation.
 
+## Public platform
+
+[FELOH public website](https://donfelohke.github.io/) provides ecosystem orientation. This repository remains authoritative for IKAI research, participant safeguards and evidence; IKAI remains research / work in progress, not a released product or commercial service.
+
 ## Research entry points
 
 - [Knowledge base](wiki/) — concepts, architecture, engineering, governance and source routing.
