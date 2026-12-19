@@ -49,3 +49,8 @@ IKAI has no public service offer or checkout. **ONLY NAKEBUSEN TRANSACTS.**
 ---
 
 **IKAI · INTEGRATION · REFLECTIVE COMPUTING**
+
+
+## Portfolio operating guide
+
+[Scope, evidence and review boundaries](docs/PORTFOLIO-OPERATING-GUIDE.md).
