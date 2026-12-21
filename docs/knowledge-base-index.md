@@ -9,7 +9,7 @@
 
 - [Architecture](../../wiki/architecture/) — reflective computing, system boundaries and spatial directions.
 - [Engineering](../../wiki/engineering/) — optical systems, cameras, displays, touch and real-time I/O.
-- [REFLECTION± — Light In, Light Out, Compute](../../wiki/engineering/optical-compute.md) — bidirectional optical-computational systems, standards, timing, photonics and experimental sequence.
+- [REFLECTION± — Light In, Light Out, Compute](../../wiki/engineering/optical-compute/) — bidirectional optical-computational systems, standards, timing, photonics and experimental sequence.
 - [Applications](../../wiki/applications/) — NAKEBUSEN Beauty Tech and GENJE embodied computing.
 - [Research method](../../wiki/research/) — research protocol, evidence maturity and reproducibility.
 - [Governance](../../wiki/governance/) — privacy, participant authority and safety.
@@ -56,7 +56,7 @@
 
 **New reader:** [Start here](../../wiki/start-here/) → [Reflective computing](../../wiki/architecture/overview/) → [Glossary](../../wiki/glossary/) → [Research method](../../wiki/research/).
 
-**Optics / I/O researcher:** [REFLECTION±](../../wiki/engineering/optical-compute.md) → [Camera-screen Bidirectional ReflectiveIO](../../wiki/engineering/realtime-io.md) → [M1 validation](IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md) → [Mirror technology research](IKAI-MIRROR-TECHNOLOGY-AND-SCHOLARLY-RESEARCH-2026-11-18.md).
+**Optics / I/O researcher:** [REFLECTION±](../../wiki/engineering/optical-compute/) → [Camera-screen Bidirectional ReflectiveIO](../../wiki/engineering/realtime-io/) → [M1 validation](IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md) → [Mirror technology research](IKAI-MIRROR-TECHNOLOGY-AND-SCHOLARLY-RESEARCH-2026-11-18.md).
 
 **Application researcher:** [NAKEBUSEN Beauty Tech](../../wiki/applications/beauty-tech/) → [GENJE](../../wiki/applications/genje/) → [Privacy and participant authority](../../wiki/governance/privacy/).
 
