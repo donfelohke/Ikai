@@ -39,5 +39,5 @@ The system may present information, options or transformations. The participant 
 ## Related records
 
 - [Privacy model](../../docs/privacy-model.md)
-- [Governance](../../GOVERNANCE.md)
+- [Repository governance](https://github.com/donfelohke/Ikai/blob/main/GOVERNANCE.md)
 - [Evidence and release criteria](../../docs/research-evidence-and-release-criteria.md)

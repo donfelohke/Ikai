@@ -3,18 +3,18 @@
 **Status: RESEARCH / DOCUMENTATION BASELINE.** IKAI is reflective-computing research, not a released product. The repository wiki and source documents are the current reading surface; the Pages portal remains unpublished until deployment is enabled and verified.
 
 > **Pages publication:** PENDING — GitHub Pages must be enabled in repository Settings before the portal URL can be treated as live.
-> **Current reading entry:** [Repository knowledge base](../wiki/)
+> **Current reading entry:** [Repository knowledge base](../../wiki/)
 
 ## Browse by research domain
 
-- [Architecture](../wiki/architecture/) — reflective computing, system boundaries and spatial directions.
-- [Engineering](../wiki/engineering/) — optical systems, cameras, displays, touch and real-time I/O.
-- [REFLECTION± — Light In, Light Out, Compute](../wiki/engineering/optical-compute.md) — bidirectional optical-computational systems, standards, timing, photonics and experimental sequence.
-- [Applications](../wiki/applications/) — NAKEBUSEN Beauty Tech and GENJE embodied computing.
-- [Research method](../wiki/research/) — research protocol, evidence maturity and reproducibility.
-- [Governance](../wiki/governance/) — privacy, participant authority and safety.
-- [Sources and evidence](../wiki/sources/) — primary project records and evidence register.
-- [Glossary](../wiki/glossary/) — canonical working terminology.
+- [Architecture](../../wiki/architecture/) — reflective computing, system boundaries and spatial directions.
+- [Engineering](../../wiki/engineering/) — optical systems, cameras, displays, touch and real-time I/O.
+- [REFLECTION± — Light In, Light Out, Compute](../../wiki/engineering/optical-compute.md) — bidirectional optical-computational systems, standards, timing, photonics and experimental sequence.
+- [Applications](../../wiki/applications/) — NAKEBUSEN Beauty Tech and GENJE embodied computing.
+- [Research method](../../wiki/research/) — research protocol, evidence maturity and reproducibility.
+- [Governance](../../wiki/governance/) — privacy, participant authority and safety.
+- [Sources and evidence](../../wiki/sources/) — primary project records and evidence register.
+- [Glossary](../../wiki/glossary/) — canonical working terminology.
 
 ## Canonical research records
 
@@ -49,16 +49,16 @@
 - [Privacy Model](privacy-model.md)
 - [Research Evidence and Release Criteria](research-evidence-and-release-criteria.md)
 - [Stewardship](STEWARDSHIP.md)
-- [Governance](../GOVERNANCE.md)
-- [Security](../SECURITY.md)
+- [Repository governance](https://github.com/donfelohke/Ikai/blob/main/GOVERNANCE.md)
+- [Security policy](https://github.com/donfelohke/Ikai/blob/main/SECURITY.md)
 
 ## Reading paths
 
-**New reader:** [Start here](../wiki/start-here/) → [Reflective computing](../wiki/architecture/overview/) → [Glossary](../wiki/glossary/) → [Research method](../wiki/research/).
+**New reader:** [Start here](../../wiki/start-here/) → [Reflective computing](../../wiki/architecture/overview/) → [Glossary](../../wiki/glossary/) → [Research method](../../wiki/research/).
 
-**Optics / I/O researcher:** [REFLECTION±](../wiki/engineering/optical-compute.md) → [Camera-screen Bidirectional ReflectiveIO](../wiki/engineering/realtime-io.md) → [M1 validation](IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md) → [Mirror technology research](IKAI-MIRROR-TECHNOLOGY-AND-SCHOLARLY-RESEARCH-2026-11-18.md).
+**Optics / I/O researcher:** [REFLECTION±](../../wiki/engineering/optical-compute.md) → [Camera-screen Bidirectional ReflectiveIO](../../wiki/engineering/realtime-io.md) → [M1 validation](IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md) → [Mirror technology research](IKAI-MIRROR-TECHNOLOGY-AND-SCHOLARLY-RESEARCH-2026-11-18.md).
 
-**Application researcher:** [NAKEBUSEN Beauty Tech](../wiki/applications/beauty-tech/) → [GENJE](../wiki/applications/genje/) → [Privacy and participant authority](../wiki/governance/privacy/).
+**Application researcher:** [NAKEBUSEN Beauty Tech](../../wiki/applications/beauty-tech/) → [GENJE](../../wiki/applications/genje/) → [Privacy and participant authority](../../wiki/governance/privacy/).
 
 ## Evidence and maturity
 
