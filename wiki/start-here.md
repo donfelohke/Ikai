@@ -49,10 +49,10 @@ A document's existence is not proof that its proposal has been implemented.
 
 ## Where to begin
 
-- [Reflective computing overview](architecture/overview/)
-- [Optical engineering](engineering/optics/)
-- [Real-time bidirectional I/O](engineering/realtime-io/)
-- [Beauty Tech](applications/beauty-tech/)
-- [GENJE](applications/genje/)
-- [Research methodology](research/)
-- [Privacy and authority](governance/privacy/)
+- [Reflective computing overview](../architecture/overview/)
+- [Optical engineering](../engineering/optics/)
+- [Real-time bidirectional I/O](../engineering/realtime-io/)
+- [Beauty Tech](../applications/beauty-tech/)
+- [GENJE](../applications/genje/)
+- [Research methodology](../research/)
+- [Privacy and authority](../governance/privacy/)
