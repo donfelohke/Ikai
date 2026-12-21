@@ -2,6 +2,11 @@
 
 ## Reflective Spatial Interface architecture · 14 December 2026
 
+## Portfolio ownership and authority · 21 December 2026
+
+The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+
+
 - [IKAI Reflective Spatial Interface (RSI) Architecture](IKAI-REFLECTIVE-SPATIAL-INTERFACE-ARCHITECTURE-2026-12-14.md) — proposed device-independent model for physical, mirror, reflected, sensor, virtual and optical coordinate frames; service contracts, privacy, data ownership and validation gates. RESEARCH / CONCEPT; no prototype or participant sensing claimed.
 
 IKAI is reflective-computing research and work in progress. This index routes readers to its knowledge base, engineering studies, research methods and privacy boundaries.
