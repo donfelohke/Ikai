@@ -16,3 +16,11 @@ Read `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md`, `SECURITY.md`, and the [IK
 - Distinguish literature review, hypothesis, research protocol, prototype, validated result, and released capability.
 - Use a focused branch and pull request. Include evidence, limitations, privacy risks, and rollback/stop conditions.
 - Human review is required for research involving people or sensitive data; do not represent an experiment as approved merely because code exists.
+
+
+## Public copy and editorial standard
+- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) to public summaries, repository descriptions and project updates.
+- Keep this repository's specialist facts, evidence and maturity authoritative here; link to the shared standard rather than duplicating it.
+- Use the IKAI research register: Use research-led language that states the question, architecture, method, privacy model, validation criteria and maturity. Preserve 'A mirror, not a judge'. Never imply face identification, biometric authority, diagnosis, emotion scoring, covert surveillance or product release.
+- Do not invent outcomes, metrics, credits, capabilities, permissions, releases or deployment status.
+- Use focused branches and pull requests; preserve provenance and human review boundaries.
