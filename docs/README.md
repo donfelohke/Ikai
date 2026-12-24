@@ -3,7 +3,7 @@
 ## Public copy and presentation · 23 December 2026
 
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, evidence, maturity labels, accessibility and publication review.
-- [FELOH public website blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) — audience hierarchy and site presentation.
+- [FELOH public website blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — canonical audience hierarchy, page structure, conversion logic and presentation acceptance criteria.
 
 ## Cross-project systems and movement research · 24 December 2026
 - [FELOH Master Systems, Research and Programme Synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — shared architecture for WARENA, IKAI, GENJE, Kinetography Lab, XR and MAVERIK; IKAI remains authoritative for reflective-computing design and participant safeguards.
@@ -100,5 +100,5 @@ The convergence proposition is an integration of domains and capabilities, not a
 
 ## Cross-portfolio research reconciliation · 24 December 2026
 
-- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — current shared evidence routing and repository/PR disposition.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-2026-12-24.md) — current shared evidence routing and repository/PR disposition.
 - [OpenXR Spatial Interaction and Participant Authority](IKAI-OPENXR-SPATIAL-INTERACTION-AND-PARTICIPANT-AUTHORITY-2026-12-24.md) — updated with platform-scoped AOSP permission semantics, Khronos runtime conformance inventory and Monado support limits.
