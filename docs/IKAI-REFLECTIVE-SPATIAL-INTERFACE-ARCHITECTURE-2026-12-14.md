@@ -2,14 +2,14 @@
 
 **Date:** 2026-12-14  
 **Status:** RESEARCH / CONCEPTUAL INTERFACE SPECIFICATION  
-**Authority:** IKAI owns reflective interaction, participant experience and participant-data semantics. WARENA owns systems, device, graphics/runtime, packaging and reproducibility engineering. GENJE owns movement and creative practice. FELOH Corpus owns shared governance and provenance.  
+**Authority:** IKAI = NAKEBUSEN + WARENA. NAKEBUSEN grounds human practice, craft, participant relationships and practice requirements; it retains authority over its own services and transactions. WARENA owns technical policy and systems/device/graphics/runtime/packaging/reproducibility engineering. IKAI integrates these domains and owns this research specification, its integration questions and evaluation evidence. GENJE remains independent in movement and creative practice and may collaborate by agreement. FELOH Corpus owns shared canon, cross-domain governance and provenance.  
 **Maturity:** Conceptual architecture only. No mirror assembly, sensor pipeline, calibration, tracking accuracy, software prototype or deployment is claimed.
 
 ## 1. Governing proposition
 
-**The mirror is the interface. The physical environment is the canvas.**
+**IKAI = NAKEBUSEN + WARENA. The mirror is one possible interface; the physical environment is the canvas.**
 
-IKAI investigates reflective computing as an interaction between reflective optics, optional sensing, local computation, spatial representation and human-directed action. A mirror is an initial research embodiment, not the definition or limit of IKAI.
+IKAI investigates reflective computing as an integration of NAKEBUSEN-grounded human practice and WARENA technical capability, including reflective optics, optional sensing, local computation, spatial representation and human-directed action. A mirror is an initial research embodiment, not the definition or limit of IKAI. Every proposed interface must trace to a human-practice need and a feasible, maintainable technical capability.
 
 IKAI remains a mirror, not a judge. The system must not identify, rank, diagnose, score or covertly monitor a person. The system is not a medical device or an authority over a participant's appearance, identity, emotion, health or ability.
 

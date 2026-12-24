@@ -13,15 +13,17 @@ A mirror is the first physical research embodiment, not the entire category. The
 
 **Core principle: a mirror, not a judge.** The system may help a person inspect, reflect and create; it must not identify, rank, diagnose, score or covertly profile people.
 
-## 2. Ecosystem relationship
+## 2. Ecosystem relationship and authority
 
-- **NAKEBUSEN:** human, cultural and commercial foundation; initial practical beauty and loc-care context.
-- **WARENA:** technical capability and infrastructure research; libre-first, local-first and reproducible computing.
-- **IKAI:** reflective-computing research and participant-facing environment.
-- **GENJE:** independent embodied creative practice involving music, movement, choreography and expression.
-- **FELOH Corpus:** authorship, terminology, cross-domain evidence and governance source of record.
+**Governing proposition: IKAI = NAKEBUSEN + WARENA.** This is an integration of domains and capabilities, not a merger, independent commercial venture or transaction channel.
 
-**NAKEBUSEN + WARENA → IKAI** expresses an application-and-capability relationship. It does not make IKAI a commercial service or move commercial authority away from NAKEBUSEN. GENJE is not merely an IKAI feature.
+- **NAKEBUSEN — GRACE / ROOT:** human practice, craft, care, beauty, aesthetics, physical experience, practitioner expertise and participant relationships. NAKEBUSEN retains authority over its services, customers and transactions; it remains the sole commercial interface.
+- **WARENA — GRIT / CAPABILITY:** hardware, GNU/Linux, embedded systems, optics, sensing, graphics, networking, local computation, reproducibility, maintenance and systems engineering.
+- **IKAI — INTEGRATION:** research questions, integration requirements, reflective-computing concepts, experiments and evidence at the intersection of NAKEBUSEN practice and WARENA capability.
+- **GENJE ZA WARENA — EXPRESSION:** independent embodied creative practice involving music, movement, choreography and expression. GENJE may collaborate on movement research; it is not an IKAI subsystem.
+- **FELOH Corpus — AUTHORSHIP / GOVERNANCE:** shared canon, terminology, cross-domain evidence, provenance and governance.
+
+Cross-repository collaboration does not transfer ownership. **ONLY NAKEBUSEN TRANSACTS.**
 
 ## 3. Research architecture
 
@@ -100,4 +102,4 @@ No face identification, biometric matching, person scoring, ranking, diagnosis, 
 
 IKAI remains research / work in progress. No IKAI TAM, revenue forecast, validated customer benefit or released product is asserted. All commercial enquiries and transactions remain with NAKEBUSEN. Every public capability claim must be traceable to implementation and test evidence.
 
-**Master conclusion:** the strongest research opportunity is the underlying architecture for reflective, bidirectional, real-time human–environment computing. The mirror is the first experimental embodiment; Beauty Tech is an initial practical context; GENJE opens the embodied creative dimension; WARENA provides the technical capability to investigate and engineer the system.
+**Master conclusion:** IKAI investigates the integration of NAKEBUSEN's human practice and WARENA's sovereign technical capability. Reflective, bidirectional, real-time human–environment computing is one research direction, not the definition of the whole programme. The mirror is one experimental embodiment; NAKEBUSEN practice grounds requirements; WARENA provides technical capability; GENJE remains an independent creative collaborator where relevant.

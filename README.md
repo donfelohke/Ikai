@@ -1,59 +1,62 @@
 # IKAI — REFLECTIVE COMPUTING
 
 **A mirror, not a judge.**  
+**Governing proposition:** **IKAI = NAKEBUSEN + WARENA.**  
 **Status:** RESEARCH / WORK IN PROGRESS — not a released product.
 
-IKAI investigates reflective computing: how reflective optics, displays, optional sensing, local computation and human-directed interaction may work together in physical environments. A mirror is an initial research embodiment, not the limit of the project.
+IKAI investigates what becomes possible when NAKEBUSEN's human practice and WARENA's sovereign technical capability are brought into a deliberate, testable relationship. This is an integration of domains and capabilities—not a merger, independent business or transaction channel.
 
-**Founder-directed proposition:** IKAI = NAKEBUSEN + WARENA.  
-NAKEBUSEN contributes the beauty and embodied-care context; WARENA contributes systems engineering and computing capability. IKAI studies their intersection. This is an integration of domains and capabilities—not a merger, separate business or transaction channel.
+**NAKEBUSEN — GRACE / ROOT** grounds the work in human practice: craft, care, beauty, aesthetics, physical experience, practitioner expertise, participant relationships and real-world needs. NAKEBUSEN remains the sole commercial and transaction interface.
+
+**WARENA — GRIT / CAPABILITY** contributes hardware, GNU/Linux, embedded systems, optics, sensing, graphics, networking, local computation, reproducibility, maintenance and systems engineering.
+
+**IKAI — INTEGRATION** researches the interface between these domains. Reflective computing and mirror systems are important directions, but no single device defines IKAI. A mirror is one possible embodiment, not the project boundary.
+
+GENJE ZA WARENA remains an independent creative and embodied practice; it may collaborate on movement research but is not an IKAI subsystem. FELOH maintains authorship, research direction, shared canon, provenance and governance.
 
 The name is recorded using the founder-provided Turkana naming context: a female name meaning “home”. This attribution is not a claim of independent linguistic or community validation.
 
-## Public platform
+## Start here
 
-[FELOH public website](https://donfelohke.github.io/) provides ecosystem orientation. This repository remains authoritative for IKAI research, participant safeguards and evidence; IKAI remains research / work in progress, not a released product or commercial service.
-
-## Research entry points
-
-- [Knowledge base](wiki/) — concepts, architecture, engineering, governance and source routing.
-- [Research protocol](docs/RESEARCH-PROTOCOL.md) · [Research agenda](docs/research-agenda.md).
+- [Convergence Research Programme — NAKEBUSEN + WARENA](docs/IKAI-NAKEBUSEN-WARENA-CONVERGENCE-RESEARCH-PROGRAMME-2026-12-24.md) — governing model, research programmes, decision gates, evidence requirements and repository authority.
+- [Orientation](docs/ORIENTATION.md) · [Foundations](docs/FOUNDATIONS.md).
+- [Research agenda](docs/research-agenda.md) · [Research protocol](docs/RESEARCH-PROTOCOL.md).
 - [Research evidence and release criteria](docs/research-evidence-and-release-criteria.md).
 - [Privacy model and participant authority](docs/privacy-model.md).
-- [Reflective-computing overview](wiki/architecture/overview.md) · [Documentation index](docs/README.md).
+- [Knowledge base](wiki/) · [Documentation index](docs/README.md).
 
-## Current engineering questions
+## Existing technical research
 
 - [M1 optical and display bench addendum](docs/IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md).
 - [M1 mirror engineering validation](docs/IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md).
 - [Mirror technology and scholarly research](docs/IKAI-MIRROR-TECHNOLOGY-AND-SCHOLARLY-RESEARCH-2026-11-18.md).
+- [Reflective Spatial Interface architecture](docs/IKAI-REFLECTIVE-SPATIAL-INTERFACE-ARCHITECTURE-2026-12-14.md).
 - [Real-time bidirectional I/O and mirror systems](docs/IKAI-REALTIME-BIDIRECTIONAL-IO-AND-MIRROR-SYSTEMS-2026-11-22.md).
 - [REFLECTION± — Light In, Light Out, Compute](docs/REFLECTION-PLUS-MINUS-LIGHT-IN-LIGHT-OUT-COMPUTE-RESEARCH-2026-11-21.md).
 
-These records describe research questions and proposed tests. They do not establish a completed optical assembly, calibrated sensing pipeline, integrated prototype, validated tracking accuracy or deployed system.
+These records describe research questions, concepts and proposed tests. They do not establish a completed optical assembly, calibrated sensing pipeline, integrated prototype, validated tracking accuracy, participant study or deployed system.
 
 ## Research boundaries
 
-1. **Participant authority:** consent, purpose limitation, access and deletion remain human-controlled.
-2. **Local-first:** personal and sensitive data should not require cloud dependence.
-3. **No biometric authority:** sensing must not become an unquestioned identity, emotion or behavioural verdict.
-4. **Evidence-led:** distinguish measured results, interpretation, hypothesis and metaphysical belief.
-5. **Maturity honesty:** publish only the capabilities and test results actually demonstrated.
+1. **Human authority:** participants and practitioners remain decision-makers; technology does not judge or override them.
+2. **Physical-first:** the physical practice remains meaningful when compute, network, sensing or display is disabled.
+3. **Local-first:** personal and sensitive data must not require cloud dependence.
+4. **No biometric authority:** no identity matching, beauty/appearance scoring, emotion inference, diagnosis, ranking or covert profiling.
+5. **Evidence-led:** distinguish source evidence, hypothesis, interpretation, implementation, measurement and validation.
+6. **Maturity honesty:** publish only the capabilities and test results actually demonstrated.
 
-IKAI is not a medical device, diagnostic system, surveillance product or autonomous judge of a person.
+IKAI is not a medical device, diagnostic system, surveillance product or autonomous judge of a person. IKAI has no public service offer or checkout. **ONLY NAKEBUSEN TRANSACTS.**
 
 ## Related repositories
 
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — GRACE / ROOT.
-- [WARENA](https://github.com/donfelohke/WARENA) — GRIT / CAPABILITY.
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared governance and evidence.
-
-IKAI has no public service offer or checkout. **ONLY NAKEBUSEN TRANSACTS.**
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — GRACE / ROOT; sole transaction interface.
+- [WARENA](https://github.com/donfelohke/WARENA) — GRIT / CAPABILITY; systems engineering and infrastructure.
+- [GENJE](https://github.com/donfelohke/Genje) — EXPRESSION; independent creative practice.
+- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared governance, evidence and provenance.
 
 ---
 
 **IKAI · INTEGRATION · REFLECTIVE COMPUTING**
-
 
 ## Portfolio operating guide
 
@@ -62,7 +65,6 @@ IKAI has no public service offer or checkout. **ONLY NAKEBUSEN TRANSACTS.**
 ## Portfolio context
 
 The canonical cross-repository ownership map, public presentation, audience journeys and evidence standards are maintained in the [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) and [Portfolio Operating Guide](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-OPERATING-GUIDE.md). These shared references do not replace this repository's specialist records or governance.
-
 
 ## Public copy and editorial standard
 

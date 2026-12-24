@@ -88,3 +88,11 @@ IKAI is a Turkana female name meaning “home”; this is the founder-provided n
 
 ## Portfolio technology boundary · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/capability map. IKAI remains reflective-computing R&D / WIP; this repository owns its protocols, privacy boundaries and engineering evidence.
+
+
+## Convergence research and portfolio reconciliation · 24 December 2026
+
+- [IKAI — NAKEBUSEN + WARENA Convergence Research Programme](IKAI-NAKEBUSEN-WARENA-CONVERGENCE-RESEARCH-PROGRAMME-2026-12-24.md) — practice-led research, technical traceability, experiment gates and authority boundaries.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence routing and cross-project integration register.
+
+The convergence proposition is an integration of domains and capabilities, not a merger, separate commercial venture or transaction channel. NAKEBUSEN remains the sole transaction authority; WARENA supplies engineering capability; IKAI integrates and evaluates; GENJE remains independent creative practice.
