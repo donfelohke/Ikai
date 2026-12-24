@@ -10,6 +10,9 @@
 
 ## Reflective Spatial Interface architecture · 14 December 2026
 
+- [OpenXR Spatial Interaction, Hand-Tracking Permissions and Participant Authority](IKAI-OPENXR-SPATIAL-INTERACTION-AND-PARTICIPANT-AUTHORITY-2026-12-24.md) — evaluates OpenXR 1.1.65 hand-tracking permission changes against IKAI's participant authority, local-first, minimisation and no-biometric-authority requirements. RESEARCH ONLY; no participant sensing or prototype claimed.
+
+
 ## Portfolio ownership and authority · 21 December 2026
 
 The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
