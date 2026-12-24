@@ -32,6 +32,11 @@ The RSI document is a technical proposal within IKAI's wider NAKEBUSEN–WARENA 
 - [Stewardship](STEWARDSHIP.md).
 - [Quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md).
 
+## Cross-project research dependencies · 24 December 2026
+
+- [WARENA-XR-01 — Extended Reality and Spatial Computing Master Research Programme](https://github.com/donfelohke/WARENA/pull/104) — movement-centred spatial-computing architecture, OpenXR/Monado qualification, OpenUSD/glTF, Labanotation/LMA distinctions and Microsoft's LabanotationSuite audit. WARENA owns runtime/system qualification; IKAI retains reflective interaction and participant-data authority.
+- [WARENA African Digital Sovereignty Programme](https://github.com/donfelohke/WARENA/pull/106) — GNUnet/GNS, GNU Taler, community networks, PAPSS and Kenya regulatory/market research. WARENA owns infrastructure research; IKAI does not become a payment or network operator.
+
 ## Ecosystem and authority
 
 - [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared canon, governance, evidence and provenance.
