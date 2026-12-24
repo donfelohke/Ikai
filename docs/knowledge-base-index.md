@@ -1,6 +1,6 @@
 # IKAI Research Knowledge Base
 
-**Status: RESEARCH / DOCUMENTATION BASELINE.** IKAI is reflective-computing research, not a released product. The repository wiki and source documents are the current reading surface; the Pages portal remains unpublished until deployment is enabled and verified.
+**Status: RESEARCH / DOCUMENTATION BASELINE.** **Governing proposition: IKAI = NAKEBUSEN + WARENA.** See the [Convergence Research Programme](IKAI-NAKEBUSEN-WARENA-CONVERGENCE-RESEARCH-PROGRAMME-2026-12-24.md) for domain authority, practice-led research programmes and decision gates. IKAI is reflective-computing research, not a released product. The repository wiki and source documents are the current reading surface; the Pages portal remains unpublished until deployment is enabled and verified.
 
 > **Pages publication:** PENDING — GitHub Pages must be enabled in repository Settings before the portal URL can be treated as live.
 > **Current reading entry:** [Repository knowledge base](../../wiki/)
