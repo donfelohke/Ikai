@@ -88,3 +88,8 @@ IKAI is a Turkana female name meaning “home”; this is the founder-provided n
 
 ## Portfolio technology boundary · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/capability map. IKAI remains reflective-computing R&D / WIP; this repository owns its protocols, privacy boundaries and engineering evidence.
+
+
+## Portfolio research reconciliation · 24 December 2026
+
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update and integration register. IKAI retains authority over reflective interaction and participant safeguards; OpenXR permission strings do not replace informed consent, purpose limitation, revocation or data minimisation.
