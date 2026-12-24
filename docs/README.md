@@ -5,6 +5,9 @@
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, evidence, maturity labels, accessibility and publication review.
 - [FELOH public website blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) — audience hierarchy and site presentation.
 
+## Cross-project systems and movement research · 24 December 2026
+- [FELOH Master Systems, Research and Programme Synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — shared architecture for WARENA, IKAI, GENJE, Kinetography Lab, XR and MAVERIK; IKAI remains authoritative for reflective-computing design and participant safeguards.
+
 ## Reflective Spatial Interface architecture · 14 December 2026
 
 ## Portfolio ownership and authority · 21 December 2026
