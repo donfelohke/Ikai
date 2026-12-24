@@ -79,3 +79,24 @@ Any human-participant study requires separate review, appropriate consent and ap
 IKAI may investigate OpenXR as an optional spatial I/O interface where a specific research question requires it. It is not a foundational dependency, a reason to introduce immersion, or permission to collect body data. WARENA remains responsible for runtime, driver and systems qualification; IKAI remains responsible for reflective interaction, participant safeguards and evidence boundaries.
 
 **Governing principle:** the participant remains the author. A sensor capability is not an entitlement to sense.
+
+
+## Evidence refresh — 24 December 2026: permission scope and runtime availability
+
+OpenXR 1.1.65 ratifies `XR_EXT_aosp_hand_tracking_permission`, a standard permission string for detailed hand-joint tracking on AOSP-based platforms. This is a platform-scoped permission identifier, not a universal OpenXR consent framework. It does not itself establish informed consent, lawful basis, purpose limitation, retention controls, access rights, withdrawal or deletion.
+
+The Khronos runtime-extension inventory must be treated as a separate source from the OpenXR specification. It reports that only Monado's Simulated Device on Linux is officially conformant; vendors building on Monado must complete the normal conformance process for their own devices. The listed Monado Desktop/Embedded Linux extension set does not list the AOSP hand-tracking permission extension. Do not assume that a ratified extension is implemented by a selected runtime or supported by a connected headset.
+
+Monado's published platform notes describe Linux as the principal environment for most hardware drivers, Android built-in IMU support as 3DoF, and Windows HMD/controller support as largely simulated. The December 22 development changelog shows ongoing engineering, not a general device compatibility guarantee.
+
+### IKAI acceptance consequence
+
+For every proposed sensing mode, record the exact platform, runtime, device, driver, firmware, extension enumeration and enabled extension set. Permission must be requested at the correct platform layer and paired with a separate, comprehensible participant choice for each purpose. The system must visibly show active sensing, provide an accessible stop path, support withdrawal and deletion, and remain useful in a no-sensing physical mode. No participant study, data capture, biometric inference or prototype is authorised by the specification update.
+
+Sources:
+- https://github.com/KhronosGroup/OpenXR-Docs/blob/main/CHANGELOG.Docs.md
+- https://github.com/KhronosGroup/OpenXR-Docs/commit/18ebc03
+- https://github.khronos.org/OpenXR-Inventory/runtime_extension_support.html
+- https://monado.freedesktop.org/
+- https://monado.freedesktop.org/getting-started.html
+- https://monado.pages.freedesktop.org/monado/_c_h_a_n_g_e_l_o_g.html

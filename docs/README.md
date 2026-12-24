@@ -96,3 +96,9 @@ IKAI is a Turkana female name meaning “home”; this is the founder-provided n
 - [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence routing and cross-project integration register.
 
 The convergence proposition is an integration of domains and capabilities, not a merger, separate commercial venture or transaction channel. NAKEBUSEN remains the sole transaction authority; WARENA supplies engineering capability; IKAI integrates and evaluates; GENJE remains independent creative practice.
+
+
+## Cross-portfolio research reconciliation · 24 December 2026
+
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — current shared evidence routing and repository/PR disposition.
+- [OpenXR Spatial Interaction and Participant Authority](IKAI-OPENXR-SPATIAL-INTERACTION-AND-PARTICIPANT-AUTHORITY-2026-12-24.md) — updated with platform-scoped AOSP permission semantics, Khronos runtime conformance inventory and Monado support limits.
