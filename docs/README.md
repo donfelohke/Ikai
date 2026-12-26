@@ -68,8 +68,6 @@ The FELOH Corpus owns the shared historical framework; IKAI owns only its reflec
 - [Identity and native technology boundary](IDENTITY-AND-NATIVE-TECHNOLOGY-BOUNDARY-2026-11-17.md).
 - [Stewardship](STEWARDSHIP.md).
 
-## Ecosystem
-
 ## Consciousness, perception and embodied experience — 2026-11-29
 
 IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
