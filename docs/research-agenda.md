@@ -33,6 +33,9 @@ Establish the shared concepts required to reason consistently across IKAI progra
 5. How do participants control records, retention, access and deletion?
 
 ### P2 — Reflective surfaces and physical interfaces
+
+**Compute Mirror subprogramme (26 December 2026):** investigate passive-first mirror operation (CLASSIC / ± DIGITAL / LIGHT OUT), and keep three output architectures distinct: A — mirror-surface optical output; B — reflected-scene / virtual-image output; C — surrounding-space projection. Architecture C is the first proposed bench demonstrator, not proof of A or B. See the [Compute Mirror master dossier](IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md), [optical architecture research](IKAI-COMPUTE-MIRROR-OPTICAL-ARCHITECTURES-2026-12-26.md), [camera and projection dossier](IKAI-COMPUTE-MIRROR-CAMERA-PROJECTION-DOSSIER-2026-12-26.md), [MK1 preliminary specification](IKAI-COMPUTE-MIRROR-MK1-SPECIFICATION-2026-12-26.md) and [experimental protocol](IKAI-COMPUTE-MIRROR-EXPERIMENTAL-PROTOCOL-2026-12-26.md).
+
 1. Which human task benefits from a reflective or spatial interface?
 2. Does an ordinary mirror plus adjacent display outperform an integrated optical surface?
 3. How do lighting, luminance, contrast, colour, viewing angle, distortion, heat, safety and serviceability compare?
@@ -65,6 +68,8 @@ GENJE remains an independent creative practice and collaborator, not an IKAI sub
 | G0 | Map NAKEBUSEN practice and non-digital baseline | Task map, stakeholder authority, unmet need and explicit non-goals |
 | G1 | Compare physical-only and interface alternatives | Task-based comparison; no technology selected by novelty |
 | G2 | Optical/display bench research | Exact components, repeatable measurements, safety and serviceability |
+| G2a | Compute Mirror passive baseline and optical architecture screening | Power-disconnected mirror baseline; documented construction; reflectance/haze/geometry where measurable; A/B/C kept distinct |
+| G2b | Camera-projector calibration and projection mapping | Intrinsic/extrinsic calibration, held-out error, repeatability, drift and offline operation |
 | G3 | Synthetic spatial/system validation | Known-answer geometry tests, timing, uncertainty, failure and recovery |
 | G4 | Tangible interaction research | Task performance, accessibility, comfort and non-camera alternatives |
 | G5 | Participant study | Appropriate review, consent, stop/withdrawal path, privacy and method |
@@ -94,4 +99,4 @@ Do not identify people, diagnose them, score or rank them, infer sensitive trait
 
 ## Current status
 
-This agenda defines candidate questions and proposed gates, not completed research findings. Each experiment remains `RESEARCH` until its evidence supports a more specific status. See the [Convergence Research Programme](IKAI-NAKEBUSEN-WARENA-CONVERGENCE-RESEARCH-PROGRAMME-2026-12-24.md) for full scope and authority boundaries.
+This agenda defines candidate questions and proposed gates, not completed research findings. Each experiment remains `RESEARCH` until its evidence supports a more specific status. See the [Convergence Research Programme](IKAI-NAKEBUSEN-WARENA-CONVERGENCE-RESEARCH-PROGRAMME-2026-12-24.md) for full scope and authority boundaries. The Compute Mirror test matrix is proposed only; no optical assembly, calibration, prototype or validation is claimed.

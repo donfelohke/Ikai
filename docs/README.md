@@ -21,6 +21,15 @@ These are shared research foundations, not a mandated framework or implementatio
 ## Cross-project systems and movement research · 24 December 2026
 - [FELOH Master Systems, Research and Programme Synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — shared architecture for WARENA, IKAI, GENJE, Kinetography Lab, XR and MAVERIK; IKAI remains authoritative for reflective-computing design and participant safeguards.
 
+## Compute Mirror research programme · 26 December 2026
+
+- [Compute Mirror — Master Research Dossier](IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md) — passive-first doctrine (CLASSIC / ± DIGITAL / LIGHT OUT), optical architectures A/B/C, research questions, evidence classification and MK1 direction. RESEARCH / WORK IN PROGRESS; no completed optical assembly claimed.
+- [ADR — Reconciliation of M1 with Compute Mirror doctrine](IKAI-COMPUTE-MIRROR-ADR-RECONCILIATION-WITH-M1-2026-12-26.md) — retains original M1 records as historical research; establishes passive-first Compute Mirror as current governing optical-computing investigation.
+- [Optical Architecture Research](IKAI-COMPUTE-MIRROR-OPTICAL-ARCHITECTURES-2026-12-26.md) — distinguishes mirror-surface, virtual-image and surrounding-space output; defines trade-offs and research sequence.
+- [Camera, Projection and Calibration Dossier](IKAI-COMPUTE-MIRROR-CAMERA-PROJECTION-DOSSIER-2026-12-26.md) — camera/projector geometry, planar-mirror calibration research, ProcamCalib and measurement criteria.
+- [MK1 Preliminary Bench Specification](IKAI-COMPUTE-MIRROR-MK1-SPECIFICATION-2026-12-26.md) — Architecture C demonstrator boundary, component requirements, modes, isolation and acceptance gates.
+- [Experimental Protocol and Test Matrix](IKAI-COMPUTE-MIRROR-EXPERIMENTAL-PROTOCOL-2026-12-26.md) — EXP-001–EXP-012 methods, measurements, pass/fail logic and evidence controls.
+
 ## Reflective Spatial Interface architecture · 14 December 2026
 
 - [OpenXR Spatial Interaction, Hand-Tracking Permissions and Participant Authority](IKAI-OPENXR-SPATIAL-INTERACTION-AND-PARTICIPANT-AUTHORITY-2026-12-24.md) — evaluates OpenXR 1.1.65 hand-tracking permission changes against IKAI's participant authority, local-first, minimisation and no-biometric-authority requirements. RESEARCH ONLY; no participant sensing or prototype claimed.
@@ -53,6 +62,7 @@ IKAI is reflective-computing research and work in progress. This index routes re
 - [Reflection± — Light In, Light Out, Compute](REFLECTION-PLUS-MINUS-LIGHT-IN-LIGHT-OUT-COMPUTE-RESEARCH-2026-11-21.md).
 - [Real-time bidirectional I/O and mirror systems](IKAI-REALTIME-BIDIRECTIONAL-IO-AND-MIRROR-SYSTEMS-2026-11-22.md) — updated with current V4L2, DMA-BUF, DRM/KMS, PipeWire and OpenXR interface contracts.
 - [WARENA — Real-time bidirectional I/O standards update](https://github.com/donfelohke/WARENA/blob/main/docs/research/REALTIME-BIDIRECTIONAL-IO-REFERENCE-UPDATE-2026-11-27.md) — shared Linux media-system integration and validation reference.
+- [Compute Mirror — Master Research Dossier](IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md) (see also section above).
 
 ## African history, knowledge and reflective futures
 - [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared evidence-led history of intellectual traditions, medicine, technology, cities, trade, ecology and cartography.
@@ -70,8 +80,6 @@ The FELOH Corpus owns the shared historical framework; IKAI owns only its reflec
 - [Foundations](FOUNDATIONS.md).
 - [Identity and native technology boundary](IDENTITY-AND-NATIVE-TECHNOLOGY-BOUNDARY-2026-11-17.md).
 - [Stewardship](STEWARDSHIP.md).
-
-## Ecosystem
 
 ## Consciousness, perception and embodied experience — 2026-11-29
 
