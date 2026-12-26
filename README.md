@@ -29,6 +29,10 @@ The name is recorded using the founder-provided Turkana naming context: a female
 
 - [Compute Mirror — Master Research Dossier](docs/IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md) — passive-first doctrine (CLASSIC / ± DIGITAL / LIGHT OUT), optical architectures A/B/C, research questions and MK1 direction.
 - [ADR — Reconciliation of M1 with Compute Mirror doctrine](docs/IKAI-COMPUTE-MIRROR-ADR-RECONCILIATION-WITH-M1-2026-12-26.md) — retains original M1 records as historical research; establishes current governing optical-computing investigation.
+- [Optical Architecture Research](docs/IKAI-COMPUTE-MIRROR-OPTICAL-ARCHITECTURES-2026-12-26.md) — A/B/C output paths and optical trade-offs.
+- [Camera, Projection and Calibration](docs/IKAI-COMPUTE-MIRROR-CAMERA-PROJECTION-DOSSIER-2026-12-26.md) — camera/projector calibration, planar-mirror method and measurement.
+- [MK1 Preliminary Bench Specification](docs/IKAI-COMPUTE-MIRROR-MK1-SPECIFICATION-2026-12-26.md) — Architecture C demonstrator scope and acceptance criteria.
+- [Experimental Protocol and Test Matrix](docs/IKAI-COMPUTE-MIRROR-EXPERIMENTAL-PROTOCOL-2026-12-26.md) — proposed repeatable experiments and evidence controls.
 
 These records describe research questions, concepts and proposed tests. They do not establish a completed optical assembly, calibrated sensing pipeline, integrated prototype, validated tracking accuracy, participant study or deployed system.
 
