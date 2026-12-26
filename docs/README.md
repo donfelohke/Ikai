@@ -12,6 +12,10 @@
 
 - [Compute Mirror — Master Research Dossier](IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md) — passive-first doctrine (CLASSIC / ± DIGITAL / LIGHT OUT), optical architectures A/B/C, research questions, evidence classification and MK1 direction. RESEARCH / WORK IN PROGRESS; no completed optical assembly claimed.
 - [ADR — Reconciliation of M1 with Compute Mirror doctrine](IKAI-COMPUTE-MIRROR-ADR-RECONCILIATION-WITH-M1-2026-12-26.md) — retains original M1 records as historical research; establishes passive-first Compute Mirror as current governing optical-computing investigation.
+- [Optical Architecture Research](IKAI-COMPUTE-MIRROR-OPTICAL-ARCHITECTURES-2026-12-26.md) — distinguishes mirror-surface, virtual-image and surrounding-space output; defines trade-offs and research sequence.
+- [Camera, Projection and Calibration Dossier](IKAI-COMPUTE-MIRROR-CAMERA-PROJECTION-DOSSIER-2026-12-26.md) — camera/projector geometry, planar-mirror calibration research, ProcamCalib and measurement criteria.
+- [MK1 Preliminary Bench Specification](IKAI-COMPUTE-MIRROR-MK1-SPECIFICATION-2026-12-26.md) — Architecture C demonstrator boundary, component requirements, modes, isolation and acceptance gates.
+- [Experimental Protocol and Test Matrix](IKAI-COMPUTE-MIRROR-EXPERIMENTAL-PROTOCOL-2026-12-26.md) — EXP-001–EXP-012 methods, measurements, pass/fail logic and evidence controls.
 
 ## Reflective Spatial Interface architecture · 14 December 2026
 
