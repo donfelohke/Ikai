@@ -9,6 +9,20 @@ How can NAKEBUSEN's human practice and WARENA's sovereign technical capability m
 
 Every proposed capability must identify both its practice need and the WARENA engineering capability required. A technology without a demonstrated practice need is not a requirement.
 
+## P0 — Foundations and systems literacy
+
+Establish the shared concepts required to reason consistently across IKAI programmes before committing to implementation-specific abstractions.
+
+1. Which fundamentals govern the physical, informational, computational and human dimensions of each research problem?
+2. Which primitives are genuinely reusable, and which are specific to one implementation?
+3. Which shared models are needed for boundaries, interfaces, data flow, coordinate frames, time, state, resources, authority and evidence?
+4. How should units, uncertainty, provenance, clock domains and coordinate conventions be represented?
+5. Which existing standards and concepts should be reused rather than redefined?
+6. How can the learning path connect mathematical and scientific basics to practical engineering exercises?
+7. Which invariants must hold across all implementations, and how can each be tested?
+
+**Foundational records:** [IKAI Foundations](FOUNDATIONS.md), [Systems Fundamentals](fundamentals.md), [System Primitives](primitives.md), [System Models](system-models.md) and [Foundations Learning Path](foundations-learning-path.md).
+
 ## Priority programmes and questions
 
 ### P1 — Human practice and experience (NAKEBUSEN-grounded)

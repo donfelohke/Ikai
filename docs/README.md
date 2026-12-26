@@ -1,5 +1,17 @@
 # IKAI Documentation Index
 
+## Foundations · 26 December 2026
+
+Start with the shared, technology-neutral foundations before selecting an implementation:
+
+- [IKAI Foundations](FOUNDATIONS.md) — governing entry point, hierarchy, policy boundaries and canonical foundation records.
+- [Systems Fundamentals](fundamentals.md) — physicality, energy, signals, space, time, information, computation, control, human practice and evidence.
+- [System Primitives](primitives.md) — reusable concepts and operations, with definitions, distinctions and contracts.
+- [System Models](system-models.md) — system boundaries, data/control planes, interfaces, spatial and temporal models, lifecycle, authority and evidence traceability.
+- [Foundations Learning Path](foundations-learning-path.md) — practical learning sequence across mathematics, physics, electronics, signals, computer science, Linux and systems engineering.
+
+These are shared research foundations, not a mandated framework or implementation stack. Basics are introductory knowledge; fundamentals are governing principles; primitives are composable building blocks; foundations are shared models and rules.
+
 ## Public copy and presentation · 23 December 2026
 
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, evidence, maturity labels, accessibility and publication review.
