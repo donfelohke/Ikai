@@ -73,14 +73,16 @@ The FELOH Corpus owns the shared historical framework; IKAI owns only its reflec
 
 ## Ecosystem
 
-## Consciousness, perception and embodied experience — 2026-11-29
-
-IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
+The repositories have distinct authority and responsibilities; IKAI integrates research across practices without becoming a separate business or transaction channel.
 
 - [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared canon, governance, evidence and provenance.
 - [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — ROOT enterprise and sole transaction interface.
 - [WARENA](https://github.com/donfelohke/WARENA) — CAPABILITY infrastructure.
 - [GENJE](https://github.com/donfelohke/Genje) — EXPRESSION and embodied creative practice.
+
+## Consciousness, perception and embodied experience — 2026-11-29
+
+IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
 
 IKAI is a Turkana female name meaning “home”; this is the founder-provided naming context. Guiding principle: **a mirror, not a judge.** No identification, ranking, diagnosis, covert monitoring or hidden profiling. **ONLY NAKEBUSEN TRANSACTS.**
 
