@@ -77,7 +77,7 @@ The repositories have distinct authority and responsibilities; IKAI integrates r
 
 - [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared canon, governance, evidence and provenance.
 - [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — ROOT enterprise and sole transaction interface.
-- [WARENA](https://github.com/donfelohke/WARENA) — CAPABILITY infrastructure.
+- [WARENA](https://github.com/donfelohke/WARENA) — CAPABILITY infrastructure and systems engineering.
 - [GENJE](https://github.com/donfelohke/Genje) — EXPRESSION and embodied creative practice.
 
 ## Consciousness, perception and embodied experience — 2026-11-29
