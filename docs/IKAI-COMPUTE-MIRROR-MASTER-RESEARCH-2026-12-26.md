@@ -93,7 +93,7 @@ Objective: Demonstrate that a conventional optical-quality mirror, local compute
 
 Acceptance tests must include passive operation with power disconnected, offline compute, calibrated projection, and physical isolation of camera/projector.
 
-Detailed BOM, geometry, measurement protocol and uncertainty requirements belong in the forthcoming MK1 Specification and Experimental Protocol documents.
+The companion MK1 Specification and Experimental Protocol are included in this research batch. They define a preliminary component envelope and proposed measurement procedure; neither is a validated bill of materials, completed calibration, or experimental result. Geometry, tolerances and uncertainty budgets remain to be established through sourced components and bench measurements.
 
 ## 8. Integration with broader IKAI programme
 
@@ -103,10 +103,10 @@ Commercial transaction authority remains exclusively with NAKEBUSEN. IKAI owns i
 
 ## 9. Immediate documentation and engineering priorities
 
-1. Publish this master dossier and the M1 reconciliation ADR.
-2. Create dedicated Optical Architectures, Camera & Projection (including Vanherck calibration), MK1 Specification, and Experimental Protocol records.
+1. Review and reconcile this master dossier, the M1 ADR and the companion optical, camera/projector, MK1 and experimental-protocol records as one research baseline.
+2. Source traceable mirror, camera, projector and compute candidates; document actual availability, interfaces, power and costs before freezing a BOM.
 3. Establish passive-mirror baseline metrology (reflectance, flatness, haze, spectral response) before any full-size custom optical construction.
-4. Integrate ProcamCalib / planar-mirror calibration methods into the experimental matrix.
+4. Reproduce or adapt ProcamCalib / planar-mirror calibration on a controlled bench; record method, residuals and held-out error.
 5. Maintain component, market and patent registers as dated research records with explicit uncertainty notes.
 
 ## 10. Maturity statement
